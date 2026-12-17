@@ -75,3 +75,7 @@ Desktop.ini
 
 *.log
 npm-debug.log*
+
+# Keep local resumes out of the public Hugo site
+/static/uploads/*[Rr]esume*.pdf
+/static/uploads/*[Cc][Vv]*.pdf

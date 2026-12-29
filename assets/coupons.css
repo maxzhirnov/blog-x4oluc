@@ -1,0 +1,78 @@
+.body .coupon-people,.body .coupon-profit{margin:2em auto;break-inside:avoid}
+.coupon-people{max-width:468px;color:var(--accent)}
+.coupon-people svg{display:block;width:100%;height:auto}
+.body .coupon-people figcaption,.body .coupon-profit figcaption{
+  font-size:clamp(14px,1.3vw,16px);color:var(--mute);line-height:1.5;text-wrap:pretty;
+}
+.coupon-profit{
+  --gain:#087952;--loss:#c03831;--sign:var(--gain);--share:20%;
+  --left:3.85em;--right:.9em;--thumb:24px;
+  max-width:620px;font-size:clamp(14px,1.32vw,16px);line-height:1.45;scroll-margin-top:2em;
+}
+.coupon-profit[data-loss]{--sign:var(--loss)}
+.profit-summary{display:flex;justify-content:space-between;color:var(--soft);font-weight:550;gap:8px}
+.profit-total{text-align:right}
+.profit-total output,.coupon-count{
+  display:flex;align-items:center;min-height:44px;font-variant-numeric:tabular-nums;
+}
+.profit-total output,.coupon-count b{font-size:clamp(25px,2.4vw,32px);font-weight:730;letter-spacing:-.04em}
+.profit-total output{color:var(--sign);justify-content:flex-end}
+.coupon-count{gap:9px;color:var(--mute)}
+.coupon-count b{color:var(--ink)}
+.coupon-count button{
+  position:relative;color:var(--accent);background:#fff;box-shadow:0 1px 3px #142d5720;
+  width:30px;height:30px;border-radius:50%;font:500 21px/1 var(--sans);cursor:pointer;
+}
+.coupon-count button:before{content:"";position:absolute;inset:-6px}
+.coupon-count button:disabled{opacity:.45;cursor:default}
+.coupon-count button:hover:enabled{background:var(--accent);color:white}
+.profit-plot,.profit-range{position:relative;margin-inline:var(--left) var(--right)}
+.profit-plot{height:clamp(140px,23vw,194px);margin-top:28px}
+.coupon-profit.ready .profit-plot{cursor:crosshair;touch-action:pan-y pinch-zoom;user-select:none}
+.profit-plot svg{display:block;width:100%;height:100%;overflow:visible}
+.profit-plot path{vector-effect:non-scaling-stroke}
+.profit-plot>span:not(.profit-guide),.profit-ticks{
+  font:400 12px/1.2 var(--mono);letter-spacing:-.03em;color:var(--mute);white-space:nowrap;
+}
+.profit-plot>span:not(.profit-guide){position:absolute;right:calc(100% + 10px);transform:translateY(-50%)}
+.profit-top{top:0}
+.profit-zero{top:33.333%}
+.profit-bottom{top:100%}
+.profit-guide{
+  position:absolute;left:var(--share);top:var(--share);bottom:-22px;
+  border-left:1px dashed var(--sign);transform:translateX(-50%);pointer-events:none;
+}
+.profit-guide:before{
+  content:"";position:absolute;left:-.5px;top:0;transform:translate(-50%,-50%);
+  width:14px;height:14px;border:3px solid white;border-radius:50%;
+  background:var(--sign);box-shadow:0 1px 6px #10172930;
+}
+.profit-range input{
+  display:block;appearance:none;-webkit-appearance:none;box-sizing:border-box;
+  width:calc(100% + var(--thumb));height:44px;margin:0 0 0 calc(var(--thumb) / -2);
+  background:none;cursor:grab;accent-color:var(--accent);padding:0;
+}
+.profit-range input:disabled{visibility:hidden}
+.profit-range input:active{cursor:grabbing}
+.profit-range input:focus-visible,.coupon-count button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.profit-range input::-webkit-slider-runnable-track{height:5px;border-radius:5px;background:#ccd5e5}
+.profit-range input::-moz-range-track{height:5px;border-radius:5px;background:#ccd5e5}
+.profit-range input::-webkit-slider-thumb{
+  appearance:none;-webkit-appearance:none;width:var(--thumb);height:var(--thumb);margin-top:-9.5px;
+  background:var(--accent);border:3px solid #fff;border-radius:50%;box-shadow:0 1px 5px #142d5740;
+}
+.profit-range input::-moz-range-thumb{
+  width:var(--thumb);height:var(--thumb);box-sizing:border-box;
+  background:var(--accent);border:3px solid #fff;border-radius:50%;box-shadow:0 1px 5px #142d5740;
+}
+.profit-ticks{display:flex;justify-content:space-between}
+.profit-ticks span{width:0;display:flex;justify-content:center}
+.body .coupon-profit figcaption{margin-top:18px}
+@media(max-width:480px){
+  .body .coupon-people,.body .coupon-profit{margin-block:1.65em}
+  .coupon-count{gap:7px}
+}
+@media print{
+  .coupon-count button,.profit-range input{visibility:hidden}
+  .coupon-profit,.coupon-people{print-color-adjust:exact}
+}

@@ -1,53 +1,70 @@
 ---
-build:
-  publishResources: true
 title: "I’d Pay Some Customers Twice"
 stamp: rewards
-summary: "Twenty customers collect both rewards. I’d still fund the second campaign if it brings eighty people we would otherwise miss."
-seo:
-  title: "I’d Pay Some Customers Twice"
-  description: "When overlapping campaign audiences can be worth paying for, how to calculate the trade-off, and which customer forecast I’d challenge before approving the budget."
+summary: "One grocery order, two $8 coupons. I’d still send Friday’s email. Try moving the slider to see when I’d change my mind."
 slug: "two-profitable-growth-plans"
 editable: false
 date: 2026-11-16
+lastmod: 2026-12-29
 draft: false
-image:
-  preview_only: true
-  alt_text: "Illustrative customer response groups. Campaign A wins 100 customers. Campaign B also reaches 100 bonus recipients, including 20 already won by A and 80 additional customers."
 authors:
   - admin
 categories:
   - growth
 ---
 
-Offer me $8 for trying your card and $8 for trying your wallet, and I’m putting the card in the wallet. I’ll pay for the groceries once and collect both.
+I love it when I enter a promo code at checkout and the box is still there.
 
-I can picture that screenshot arriving in the budget chat. I might still approve the campaigns.
+I take that as an invitation.
 
-Give each campaign a forecast of 100 customers. Twenty are the same people, who would join with either offer. The other 80 in each group need that particular offer. Assume a new customer brings the financial group $12 of contribution over six months, after other variable costs and before rewards. Paying both bonuses leaves the shared customers’ expected activity unchanged.
+Imagine I’m ordering groceries from a new delivery service. I’ve got an $8 coupon on a flyer stuck to my fridge and another one in my inbox.
 
-![Assumed customer response groups. A wins 100 customers. Of B’s 100 bonus recipients, 20 are already won by A and 80 are additional.](featured.png)
+I try both. My groceries are now $16 cheaper.
 
-Running A alone earns $400 after its bonuses. Adding B brings 80 genuinely additional customers, worth $4 each after their $8 reward. That’s $320. The 20 shared customers cost another $8 apiece, or $160, for business A already wins.
+I can picture my receipt landing in the marketing team’s chat.
 
-I’m left with $160 of additional profit. The two campaigns together earn $560 against $400 from A alone. I can approve that and still be irritated by the duplicate payouts.
+> Are we seriously paying this guy twice?
 
-For the shared customer, the second payment costs the full $8. Their combined profit is now minus $4, but we could already earn plus $4 from them with A. That $8 deterioration is what the new customers have to pay for.
+As the guy, I’d like to thank everyone involved.
 
-At these margins, I need more than two additional customers for every shared one. With 100 bonus recipients in B, the extra profit disappears at roughly 33 shared customers. Twenty gives me room. Thirty leaves just $40. That’s a very different proposal to take into the same budget meeting.
+Now put me in charge of the marketing budget.
 
-That limit depends on what the additional customers are worth. At $10 each before rewards, the break-even point falls to 20 shared recipients out of 100.
+It’s Thursday. The next email goes out tomorrow. The earliest we can fix the checkout is Monday.
 
-![With $12 of contribution per additional customer and an $8 reward, 20 shared recipients out of 100 leave $160 of extra profit. Around 33 shared recipients leave no gain over A alone.](overlap-threshold.png)
+**Do I cancel Friday’s email?**
 
-I’d still ask whether we can avoid paying the second bonus. A reliable exclusion that preserves the additional customers saves $160 here. I’d weigh that saving against implementation costs and the contribution lost to extra friction.
+Here’s the forecast. I made it up, along with the store.
 
-The number I’d argue about hardest is 80. It has to mean customers we would otherwise miss. Finding an ID only in B’s report tells me where we recorded that customer. I also need a credible estimate of what they’d have done with A running on its own.
+The flyer alone would bring in 100 customers. So would the email. Twenty of us would order with either offer. Give us both codes and we’ll use both.
 
-Where possible, I’d leave A running and randomly withhold B from part of the eligible group. I’d compare group contribution over the same period. A lift in wallet activations is useful context. The budget needs the extra value left after the extra rewards.
+{{< coupons "people" >}}
 
-Before that evidence exists, the proposal has a forecast. I’d want a range for the shared and additional customers, including a version where B reaches more people A would win anyway. A forecast that barely clears the line would get a smaller first commitment from me. I’m more comfortable paying for overlap when the plan has room to absorb a mistake about who is really new.
+Say the store makes $12 per new customer over six months, after costs but before coupons. With the flyer alone, that leaves $4 each, or $400.
 
-The double-bonus screenshot belongs in the review. So does the customer who would have stayed with another provider if we’d cancelled B.
+The email brings in 80 more people at $4 each. That’s $320. The 20 of us with flyers on our fridges collect another $8 each. There goes $160.
 
-*All figures are illustrative. Customer groups describe assumed responses to the offers. Shared customers bring no additional contribution from receiving both. Costs and value use the same six-month window.*
+We’re left with **$560 instead of $400**.
+
+I can approve that and still be irritated by the duplicate payouts.
+
+It takes two extra customers just to cover my second coupon. How many people like me can the store afford?
+
+{{< coupons "profit" >}}
+
+**The number I’d argue about hardest is 80.**
+
+Let’s replay my order with the one-code limit in place.
+
+The flyer got me to fill my basket. By checkout, I’m on the sofa. My phone is in my hand. The flyer is in the kitchen.
+
+Guess which code I use.
+
+The coupon report gives the email credit for a new customer. All the email did was save me a walk to the fridge.
+
+So yes, I’d send Friday’s email. I’d give every eligible household the flyer, then randomly leave some of them off the mailing list.
+
+Six months later, I’d compare the average profit per household in each group, after coupons. I’d count the households that never ordered, too.
+
+On Monday I’d limit orders to one coupon each. If all 180 customers still order, that saves another $160.
+
+And I’d get my own grocery order in on Sunday.

@@ -37,6 +37,10 @@
   {{ $css = $css | append "messages.css" }}
   {{ with resources.Get "messages.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
 {{ end }}
+{{ if and $article (.HasShortcode "coupons") }}
+  {{ $css = $css | append "coupons.css" }}
+  {{ with resources.Get "coupons.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+{{ end }}
 {{ range $css }}{{ with resources.Get . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 {{ if .IsHome }}
   {{ range slice "sweep.js" "confetti.js" "card.js" }}{{ with resources.Get . | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}

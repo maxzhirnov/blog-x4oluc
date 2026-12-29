@@ -1,0 +1,86 @@
+{{- if eq (.Get 0) "people" -}}
+<figure class="coupon-people">
+  <svg viewBox="0 0 446 254" role="img" aria-labelledby="people-title">
+    <title id="people-title">80 customers use the flyer alone, 20 use both codes and 80 use the email alone.</title>
+    <defs>
+      <clipPath id="flyer"><circle cx="140" cy="127" r="120"/></clipPath>
+    </defs>
+    <g stroke="currentColor" stroke-width="1.6">
+      <circle cx="140" cy="127" r="120" fill="#fff"/>
+      <circle cx="306" cy="127" r="120" fill="#e1eaff"/>
+      <circle cx="306" cy="127" r="120" fill="currentColor" clip-path="url(#flyer)"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 5" stroke-linecap="round" opacity=".55">
+      <circle cx="140" cy="127" r="113"/>
+      <circle cx="306" cy="127" r="113"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(111 76) rotate(-12)">
+        <path d="M-19-12H19V-4a4 4 0 0 0 0 8v8h-38V4a4 4 0 0 0 0-8Z"/>
+        <path d="M7-11V11" stroke-dasharray="1 4"/>
+        <path d="M-11-4h11m-11 5h7m-7 4h4"/>
+      </g>
+      <g transform="translate(335 76) rotate(12)">
+        <rect x="-18" y="-12" width="36" height="24" rx="3"/>
+        <path d="M-17-10 0 3 17-10M-17 10-5-1m22 11L5-1"/>
+      </g>
+    </g>
+    <g text-anchor="middle" fill="var(--ink)" font-size="18" font-weight="570">
+      <g font-size="41" font-weight="740" letter-spacing="-2">
+        <text x="111" y="141">80</text>
+        <text x="335" y="141">80</text>
+        <text x="223" y="131" fill="white" font-size="33">20</text>
+      </g>
+      <text x="111" y="169">Flyer only</text>
+      <text x="335" y="169">Email only</text>
+      <text x="223" y="155" fill="white" font-size="17">Both</text>
+    </g>
+  </svg>
+  <figcaption>200 coupons, 180 customers.</figcaption>
+</figure>
+{{- else -}}
+<figure class="coupon-profit" id="overlap">
+  <div class="profit-summary">
+    <div>
+      <label for="shared">Used both codes</label>
+      <div class="coupon-count">
+        <button type="button" data-step="-1" aria-label="One fewer person" hidden>−</button>
+        <span><b data-count>20</b> / 100</span>
+        <button type="button" data-step="1" aria-label="One more person" hidden>+</button>
+      </div>
+    </div>
+    <div class="profit-total">Extra profit
+      <output for="shared" aria-label="Extra profit from sending the email">+$160</output>
+    </div>
+  </div>
+  <div class="profit-plot" aria-hidden="true">
+    <span class="profit-top">+$400</span><span class="profit-zero">$0</span><span class="profit-bottom">−$800</span>
+    <svg viewBox="0 0 300 150" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gain" x2="0" y2="100%">
+          <stop stop-color="var(--gain)" stop-opacity=".16"/>
+          <stop offset="1" stop-color="var(--gain)" stop-opacity=".02"/>
+        </linearGradient>
+        <linearGradient id="loss" x2="0" y2="100%">
+          <stop stop-color="var(--loss)" stop-opacity=".02"/>
+          <stop offset="1" stop-color="var(--loss)" stop-opacity=".13"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 0L100 50H0Z" fill="url(#gain)"/>
+      <path d="M100 50H300V150Z" fill="url(#loss)"/>
+      <g fill="none">
+        <path d="M0 0H300M0 150H300" stroke="#bec6d4" stroke-dasharray="3 5"/>
+        <path d="M0 50H300" stroke="#8995aa"/>
+        <path d="M0 0L100 50" stroke="var(--gain)" stroke-width="2.5"/>
+        <path d="M100 50L300 150" stroke="var(--loss)" stroke-width="2.5"/>
+      </g>
+    </svg>
+    <span class="profit-guide"></span>
+  </div>
+  <div class="profit-range">
+    <input id="shared" type="range" min="0" max="100" step="1" value="20" disabled aria-describedby="profit-hint">
+    <div class="profit-ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+  </div>
+  <figcaption id="profit-hint">If 33 shoppers use both coupons, the email adds $4. At 34, we’re $8 worse off.</figcaption>
+</figure>
+{{- end -}}

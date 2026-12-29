@@ -6,7 +6,7 @@ slug: "marketing-manager-proactivity-guide-2025"
 editable: false
 date: 2025-11-18
 lastmod: 2026-12-29
-draft: false
+draft: true
 
 authors:
   - admin

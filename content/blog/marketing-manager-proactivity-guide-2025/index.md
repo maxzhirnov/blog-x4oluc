@@ -1,7 +1,7 @@
 ---
 title: "I’d Like You to Be More Proactive"
 stamp: plane
-summary: "At 10:05, you give me exactly the heads-up I asked for. By 10:37, I’ve given you a good reason to think twice next time."
+summary: "At 10:05, you give your boss exactly the heads-up they asked for. By 10:37, you’ve got a good reason to think twice next time."
 slug: "marketing-manager-proactivity-guide-2025"
 editable: false
 date: 2025-11-18
@@ -17,58 +17,64 @@ tags:
   - growth
 ---
 
-Imagine I’m your manager. It’s 10:05 on a Tuesday, and you’ve just sent me exactly the kind of message I’m always asking for.
+It’s 10:05 on a Tuesday. Your boss has asked you to speak up as soon as something looks off. So you do.
 
 {{< message from="You" outgoing=true >}}
-Hey, can you hold off on doubling the ad budget at noon? The dashboard shows zero signups this morning. Could be the form, could be the dashboard. I’ll check both and get back to you by eleven.
+Hey, can you hold off on doubling the ad budget at noon? The dashboard says we haven’t had a single signup all morning. Could be the form, could be the dashboard. I’ll check both and get back to you by eleven.
 {{< /message >}}
 
-You caught it early. You’ve got a plan. You’ve given me one very specific thing to do.
+You open the signup form in a new tab.
 
-Then, at the bottom of your screen, you see it.
-
-{{< message from="Maksim" typing="Maksim is typing" >}}
+{{< message from="Your boss" typing="Your boss is typing" >}}
 Any idea what’s going on?
 {{< /message >}}
 
 You start to reply.
 
-{{< message from="Maksim" typing="Maksim is typing" >}}
+{{< message from="Your boss" typing="Your boss is typing" >}}
 Have you tried signing up yourself?
 {{< /message >}}
 
-You have. In fact, you’re halfway through typing “Yes, and…” when I have an idea.
+You get as far as “I’m about to” before the next message pops up.
 
-{{< message from="Maksim" >}}
+{{< message from="Your boss" >}}
 Let’s jump on a call. It’ll be quicker.
 {{< /message >}}
 
-Quicker for me, certainly.
+Twenty minutes later, you’re still sharing your screen. Your boss missed what happened when you clicked Submit. Could you do it again?
 
-Twenty minutes later, you’re sharing your screen, walking me through the signup form for the second time because I missed what happened when you clicked Submit.
-
-At 10:37, you ask me a very good question.
+The call ends at 10:37. You still don’t know what’s happening with the budget at noon.
 
 {{< message from="You" outgoing=true >}}
 Did you put the budget increase on hold?
 {{< /message >}}
 
-I have to scroll back up to see what you’re talking about.
+{{< message from="Your boss" >}}
+Oh, sorry, I missed that. Doing it now.
+{{< /message >}}
 
-The following Tuesday, something else looks a little off. You open our chat, type “Hey, quick heads-up” and think about how much you could get done in the next half hour if I didn’t know about it yet.
+The following Tuesday, the dashboard shows twice as many signups as usual. You open the chat and type “Hey, quick heads-up.”
+
+You glance at the clock. Half an hour until your next meeting. Just enough time for another quick call.
 
 You delete the message.
 
-Six months later, we’re sitting in your performance review. I tell you that you do great work, but I sometimes find out about problems a little late.
+Twenty minutes later, you tell your boss the dashboard is counting every signup twice. You get a thumbs-up.
 
-*I’d like you to be more proactive.*
+You’ve still got ten minutes before your meeting.
 
-I think you were doing just fine at 10:05.
+You used to send two messages. The first was “Something looks off.” The second was “Here’s what happened.”
 
-If I could have another go at 10:06, here’s what I’d send.
+Now you only send the second one. Sometimes that takes twenty minutes. Sometimes it takes two days.
 
-{{< message from="Maksim" >}}
-I’ve put the increase on hold. Thanks for catching it. Talk at eleven.
+Six months later, at your performance review, your boss says, “You do great work. I just wish you’d give me a heads-up a little sooner, even if you’re still figuring things out. *I’d like you to be more proactive.*”
+
+Let’s go back to that first Tuesday. It’s 10:06. Imagine your boss sends this instead.
+
+{{< message from="Your boss" >}}
+I’ve put the increase on hold. Thanks for catching that. Talk at eleven.
 {{< /message >}}
 
-The part I’d need to work on is the next 54 minutes.
+At 10:07, your boss types “Have you tried signing up yourself?”
+
+This time, it’s your boss who deletes the message.

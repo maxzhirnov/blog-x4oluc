@@ -1,0 +1,31 @@
+.body .chat-message{
+  width:fit-content;max-width:min(84%,28em);margin:1.35em 0;
+  padding:.62em .96em .68em;border:0;border-radius:1.18em 1.18em 1.18em .3em;
+  background:#fff;color:var(--ink);box-shadow:0 1px 3px #142d5712;
+  font-size:clamp(16px,1.42vw,18px);line-height:1.47;letter-spacing:-.012em;
+}
+.body .chat-message.outgoing{
+  margin-inline-start:auto;border-radius:1.18em 1.18em .3em 1.18em;
+  background:var(--accent);color:white;
+}
+.body p.chat-typing{
+  margin:1.6em 0 .45em .95em;font-size:clamp(14px,1.2vw,15px);
+  font-weight:550;line-height:1.45;color:var(--mute);
+}
+.chat-typing em{font-style:normal}
+.body .chat-typing+.chat-message{margin-top:0}
+.chat-dots{
+  display:inline-flex;gap:3px;margin-inline-start:5px;vertical-align:3px;
+  font-size:0;color:var(--accent);
+}
+.chat-dots i{width:4px;height:4px;border-radius:50%;background:currentColor}
+@media (prefers-reduced-motion:no-preference){
+  .chat-typing.is-typing i{animation:typing-dot .53s ease-in-out 2}
+  .chat-typing.is-typing i:nth-child(2){animation-delay:.09s}
+  .chat-typing.is-typing i:nth-child(3){animation-delay:.18s}
+}
+@keyframes typing-dot{
+  0%,65%,100%{transform:translateY(0);opacity:1}
+  16%{opacity:.55}
+  33%{transform:translateY(-4px);opacity:1}
+}

@@ -1,0 +1,6 @@
+{{- with .Get "typing" -}}
+<p class="chat-typing"><em>{{ . }}<span class="chat-dots">…<i></i><i></i><i></i></span></em></p>
+{{ end -}}
+<blockquote class="chat-message{{ if .Get "outgoing" }} outgoing{{ end }}" aria-label="{{ .Get "from" }}">
+  <p>{{ trim .Inner " \n\t" | markdownify }}</p>
+</blockquote>

@@ -33,6 +33,10 @@
 {{ if .IsHome }}{{ $css = $css | append "card.css" }}{{ end }}
 {{ if eq .Type "projects" }}{{ $css = $css | append "projects.css" }}{{ end }}
 {{ if or (eq .Section "blog") (in (slice "term" "taxonomy") .Kind) }}{{ $css = $css | append "blog.css" }}{{ end }}
+{{ if and $article (.HasShortcode "message") }}
+  {{ $css = $css | append "messages.css" }}
+  {{ with resources.Get "messages.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+{{ end }}
 {{ range $css }}{{ with resources.Get . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 {{ if .IsHome }}
   {{ range slice "sweep.js" "confetti.js" "card.js" }}{{ with resources.Get . | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}

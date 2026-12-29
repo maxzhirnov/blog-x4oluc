@@ -19,25 +19,29 @@ tags:
 
 Imagine I’m your manager. It’s 10:05 on a Tuesday, and you’ve just sent me exactly the kind of message I’m always asking for.
 
-> Hey, can you hold off on doubling the ad budget at noon? The dashboard shows zero signups this morning. Could be the form, could be the dashboard. I’ll check both and get back to you by eleven.
+{{< message from="You" outgoing=true >}}
+Hey, can you hold off on doubling the ad budget at noon? The dashboard shows zero signups this morning. Could be the form, could be the dashboard. I’ll check both and get back to you by eleven.
+{{< /message >}}
 
 You caught it early. You’ve got a plan. You’ve given me one very specific thing to do.
 
 Then, at the bottom of your screen, you see it.
 
-*Maksim is typing…*
-
-> Any idea what’s going on?
+{{< message from="Maksim" typing="Maksim is typing" >}}
+Any idea what’s going on?
+{{< /message >}}
 
 You start to reply.
 
-*Maksim is typing…*
-
-> Have you tried signing up yourself?
+{{< message from="Maksim" typing="Maksim is typing" >}}
+Have you tried signing up yourself?
+{{< /message >}}
 
 You have. In fact, you’re halfway through typing “Yes, and…” when I have an idea.
 
-> Let’s jump on a call. It’ll be quicker.
+{{< message from="Maksim" >}}
+Let’s jump on a call. It’ll be quicker.
+{{< /message >}}
 
 Quicker for me, certainly.
 
@@ -45,7 +49,9 @@ Twenty minutes later, you’re sharing your screen, walking me through the signu
 
 At 10:37, you ask me a very good question.
 
-> Did you put the budget increase on hold?
+{{< message from="You" outgoing=true >}}
+Did you put the budget increase on hold?
+{{< /message >}}
 
 I have to scroll back up to see what you’re talking about.
 
@@ -61,6 +67,8 @@ I think you were doing just fine at 10:05.
 
 If I could have another go at 10:06, here’s what I’d send.
 
-> I’ve put the increase on hold. Thanks for catching it. Talk at eleven.
+{{< message from="Maksim" >}}
+I’ve put the increase on hold. Thanks for catching it. Talk at eleven.
+{{< /message >}}
 
 The part I’d need to work on is the next 54 minutes.

@@ -1,0 +1,7 @@
+{{ $full := .resource.Fit "1720x1720 webp q89" }}
+{{ $small := .resource.Fit "820x960 webp q86" }}
+<figure>
+<a href="{{ $full.RelPermalink }}" class="photo">
+<img src="{{ $small.RelPermalink }}" {{ if lt $small.Width $full.Width }}srcset="{{ $small.Permalink }} {{ $small.Width }}w, {{ $full.Permalink }} {{ $full.Width }}w"{{ end }} sizes="(max-width: 760px) 90vw, 690px" width="{{ $full.Width }}" height="{{ $full.Height }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+</a>{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

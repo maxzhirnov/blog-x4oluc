@@ -1,0 +1,4 @@
+{{ $src := .Destination | safeURL }}
+{{ with .Page.Resources.GetMatch .Destination }}
+  {{ partial "picture.html" (dict "resource" . "alt" $.Text "caption" $.Title) }}
+{{ else }}<img src="{{ $src }}" alt="{{ .Text }}" loading="lazy">{{ end }}

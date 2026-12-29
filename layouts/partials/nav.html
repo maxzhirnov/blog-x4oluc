@@ -1,0 +1,5 @@
+<nav aria-label="{{ i18n "main" }}">
+  {{ range slice "about" "projects" "blog" }}
+    <a {{ if or (eq $.Section .) (eq $.Type .) }}aria-current="page"{{ end }} href="{{ printf "%s/" . | relLangURL }}">{{ i18n . }}</a>
+  {{ end }}
+</nav>

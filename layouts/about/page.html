@@ -1,0 +1,28 @@
+{{ define "main" }}
+<section class="about-top"><img src="/assets/portrait.webp" alt="{{ site.Title }}" width="683" height="800">
+  <div><h1>{{ .Params.heading }}</h1><p class="line">{{ .Params.lead }}</p><p>{{ .Description }}</p>
+    <div class="links"><a href="mailto:{{ site.Data.contact.email }}">Email</a>{{ partial "social.html" . }}</div>
+  </div>
+</section>
+<section class="timeline" aria-labelledby="career">
+  <h2 id="career">{{ .Params.career }}</h2>
+  <ol role="list">
+    {{ range .Params.jobs }}
+    <li{{ if .current }} aria-current="true"{{ end }}>
+      <span class="year">{{ .period }}</span>
+      <span class="track" aria-hidden="true">
+        <svg width="20" height="20" viewBox="-10 -10 20 20" fill="none" stroke="currentColor">
+          {{ if .current }}
+          <path d="M-8 0H8 M0-8V8 M-5.66-5.66 5.66 5.66 M-5.66 5.66 5.66-5.66" stroke-width="2.2" stroke-linecap="round"/>
+          {{ else }}
+          <circle r="3.75" stroke-width="1.5"/>
+          {{ end }}
+        </svg>
+      </span>
+      <div class="job"><h3>{{ .place }}</h3><p>{{ .role }}</p></div>
+    </li>
+    {{ end }}
+  </ol>
+</section>
+<div class="after"><a class="next" href="{{ "media/" | relLangURL }}">{{ i18n "media" }} {{ partial "icon.html" "right" }}</a></div>
+{{ end }}

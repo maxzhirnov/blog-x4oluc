@@ -1,0 +1,16 @@
+{{- $post := .post -}}
+{{- $index := .index -}}
+{{- range $post.Params.photos -}}
+  {{- $photo := . -}}
+  {{- with $post.Resources.GetMatch .src -}}
+    {{- if not $photo.alt }}{{ errorf "Missing alt in %s for %s" $post.File.Path .Name }}{{ end -}}
+    {{- $max := .Fit "1920x1920 q88 webp" -}}
+    {{- $thumb := .Fit "840x980 q83 webp" -}}
+    <figure>
+      <a class="photo" href="{{ $max.RelPermalink }}"{{ if $index }} data-post="{{ $post.RelPermalink }}" data-title="{{ $post.Title }}"{{ end }}>
+        <img src="{{ $thumb.RelPermalink }}" alt="{{ $photo.alt }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async">
+      </a>
+      {{ with $photo.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+  {{- else -}}{{ errorf "Missing photo in %s: %s" $post.File.Path .src }}{{- end -}}
+{{- end -}}

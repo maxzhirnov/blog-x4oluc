@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="archive">
+<a class="back" href="{{ "blog/" | relLangURL }}">{{ partial "icon.html" "left" }} {{ i18n "back" }}</a>
+<h1>{{ if .IsNode }}{{ .Title | humanize }}{{ else }}{{ .Title }}{{ end }}</h1>
+{{ if eq .Kind "taxonomy" }}
+  <ul role="list" class="taxonomy-links">
+    {{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title | humanize }} {{ partial "icon.html" "right" }}</a></li>{{ end }}
+  </ul>
+{{ else }}
+  {{ partial "archive.html" (dict "page" . "entries" .RegularPages.ByDate.Reverse) }}
+{{ end }}</section>
+{{ end }}

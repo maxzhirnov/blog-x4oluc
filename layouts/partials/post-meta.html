@@ -1,0 +1,5 @@
+<span class="post-meta">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_medium" .Date }}</time>
+  <span>{{ .ReadingTime }} {{ i18n "minutes" }}<span class="reading"> {{ i18n "reading" }}</span></span>
+  <span class="post-lang">{{ upper .Language.Lang }}</span>
+</span>

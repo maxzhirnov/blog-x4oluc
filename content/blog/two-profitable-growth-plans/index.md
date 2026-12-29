@@ -1,5 +1,8 @@
 ---
+build:
+  publishResources: true
 title: "I’d Pay Some Customers Twice"
+stamp: rewards
 summary: "Twenty customers collect both rewards. I’d still fund the second campaign if it brings eighty people we would otherwise miss."
 seo:
   title: "I’d Pay Some Customers Twice"

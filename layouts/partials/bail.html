@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+ <defs>
+  <!-- В локальных координатах лента занимает x=9.5..42.5. Бейдж начинается с y=48,
+       прорезь проходит от 61 до 70. Нижний край металла уходит за её кромку. -->
+  <linearGradient id="hw-satin" x1=".2" y1="0" x2=".76" y2="1">
+   <stop stop-color="#f6f7fa"/><stop offset=".29" stop-color="#e0e4eb"/><stop offset=".7" stop-color="#b9c1cd"/><stop offset="1" stop-color="#abb4c1"/>
+  </linearGradient>
+  <linearGradient id="hw-edge">
+   <stop stop-color="#606b7c"/><stop offset=".048" stop-color="#f6faff"/><stop offset=".12" stop-color="#cad0d9"/><stop offset=".6" stop-color="#949da9"/><stop offset=".9" stop-color="#6e7885"/><stop offset=".96" stop-color="#eef3fc"/><stop offset="1" stop-color="#515b67"/>
+  </linearGradient>
+  <linearGradient id="hw-cylinder" x2="0" y2="1">
+   <stop stop-color="#7c8592"/><stop offset=".21" stop-color="#f9fcff"/><stop offset=".38" stop-color="#d8dfe9"/><stop offset=".75" stop-color="#939caa"/><stop offset=".9" stop-color="#757b85"/><stop offset="1" stop-color="#acb7c7"/>
+  </linearGradient>
+  <linearGradient id="hw-occlusion" x2="0" y2="1">
+   <stop stop-color="#19202d" stop-opacity="0"/><stop offset=".62" stop-color="#1b2334" stop-opacity=".1"/><stop offset="1" stop-color="#101829" stop-opacity=".74"/>
+  </linearGradient>
+  <radialGradient id="hw-shadow"><stop stop-color="#14213c" stop-opacity=".45"/><stop offset="1" stop-color="#172643" stop-opacity="0"/></radialGradient>
+  <pattern id="hw-grain" width="7" height=".68" patternUnits="userSpaceOnUse">
+   <path d="M0 .18H7" stroke="#fff" stroke-width=".17" opacity=".19"/><path d="M1 .5H5" stroke="#495670" stroke-width=".15" opacity=".2"/>
+  </pattern>
+  <g id="hw-etch" fill="none">
+   <path id="hw-star" d="M-4.3 0H4.3M0-4.3V4.3M-3.04-3.04L3.04 3.04M-3.04 3.04L3.04-3.04" stroke-width="1.12"/>
+   <use href="#hw-star" y=".53" stroke="#fff" opacity=".74"/><use href="#hw-star" stroke="#677181"/>
+  </g>
+  <g id="hw-shoe">
+   <rect x="7.2" y=".2" width="37.6" id="hw-cap-a" height="17.8" rx="3" fill="url(#hw-edge)" stroke="#596474" stroke-width=".38"/>
+   <rect x="7.85" y=".65" width="36.3" height="16.1" rx="2.45" fill="url(#hw-satin)"/>
+   <rect x="7.85" y=".65" width="36.3" height="16.1" rx="2.45" fill="url(#hw-grain)"/>
+   <path d="M8.25 14.5V3.3Q8.25 1 10.6 1H41Q43.9 1 43.9 3.8" fill="none" stroke="#fff" stroke-opacity=".87" stroke-width=".65"/>
+   <path d="M11 16.3H41" stroke="white" opacity=".5" stroke-width=".56"/>
+  </g>
+  <clipPath id="hw-lip"><rect width="52" height="68.55"/></clipPath>
+
+   <path id="hw-wire" d="M17 70.45Q10.4 70.45 10.4 62.4V42Q10.4 38.3 12.8 35.5L20.8 25.2Q22.2 23 26 23Q29.8 23 31.2 25.2L39.2 35.5Q41.6 38.3 41.6 42V62.4Q41.6 70.45 35 70.45Z"/>
+  <!-- A. Гнутая проволочная скоба, опрессовка и поперечная ось -->
+  <g id="hw-a" clip-path="url(#hw-lip)">
+   <ellipse cx="11" cy="58.5" rx="5.6" ry="12.8" fill="url(#hw-shadow)"/>
+   <ellipse cx="43" cy="58.5" rx="5.6" ry="12.8" fill="url(#hw-shadow)"/>
+   <ellipse cx="26" cy="68" rx="21" ry="3" fill="url(#hw-shadow)"/>
+   <g fill="none">
+    <use href="#hw-wire" stroke="#596271" stroke-width="4.85"/>
+    <use href="#hw-wire" stroke="#b5bfcb" stroke-width="3.94"/>
+    <use href="#hw-wire" stroke="#778191" x=".9" y=".34" stroke-width="1.1"/>
+    <use href="#hw-wire" stroke="#eff4fd" x="-.7" y="-.34" stroke-width="1.22"/>
+    <use href="#hw-wire" stroke="#fff" x="-.96" y="-.4" stroke-width=".41"/>
+    <use href="#hw-wire" stroke="url(#hw-occlusion)" stroke-width="4.8"/>
+   </g>
+   <path d="M17 14H35L32 23Q31 26 27 26H25Q21 26 20 23Z" fill="url(#hw-edge)"/>
+   <rect x="16.5" y="17" width="19" height="9.3" rx="3.6" fill="url(#hw-cylinder)" stroke="#5d6877" stroke-width=".4"/>
+   <path d="M20 17.8V25.3M32 17.8V25.3" stroke="#586272" stroke-width=".65"/>
+   <path d="M20.7 18V25M32.7 18V25" stroke="#fbfcff" opacity=".9" stroke-width=".48"/>
+   <use href="#hw-shoe"/><use href="#hw-etch" transform="translate(26 8.7) scale(.93)"/>
+  </g>
+ </defs>
+</svg>

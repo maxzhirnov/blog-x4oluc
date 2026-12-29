@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article class="article">
+  <header class="letterhead">
+    <a class="back" href="{{ "blog/" | relLangURL }}">{{ partial "icon.html" "left" }} {{ i18n "back" }}</a>
+    {{ partial "stamp.html" . }}
+    <h1>{{ .Title }}</h1>
+    {{ partial "post-meta.html" . }}
+  </header>
+  <div class="body">{{ .Content | replaceRE `^<h4([^>]*)>(.*?)</h4>` `<p class="subtitle"$1>$2</p>` | safeHTML }}</div>
+  {{ if .Params.photos }}<div class="photos">{{ partial "album.html" (dict "post" . "index" false) }}</div>{{ end }}
+  {{ if or .Params.photos (in .Content "class=\"photo\"") }}{{ partial "viewer.html" . }}{{ end }}
+  <a class="sign-off" href="{{ "about/" | relLangURL }}" aria-label="{{ site.Title }} · {{ i18n "about" }}">{{ partial "mark.html" . }}</a>
+  {{ with .PrevInSection }}
+  <a class="post-link read-next" href="{{ .RelPermalink }}">
+    <div><span class="more-posts">{{ i18n "more" }} {{ partial "icon.html" "right" }}</span>
+      <span class="next-title">{{ .LinkTitle }}</span>
+    </div>
+    {{ partial "stamp.html" . }}
+  </a>
+  {{ end }}
+</article>
+{{ end }}

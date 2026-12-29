@@ -1,0 +1,68 @@
+- title: Speaking
+  icon: mic
+  items:
+  - title: Mobile Forum 2026
+    meta: April 13, 2026
+    description: A panel on how to promote financial services in mobile apps.
+    url: https://mobileforum.ru/table
+    ru:
+      meta: 13 апреля 2026
+      description: Обсудили, как продвигать финансовые сервисы в мобильных приложениях.
+  ru: Выступления
+- title: In the press
+  icon: conversation
+  items:
+  - title: Cossa
+    description: My take on growth and decision-making in digital marketing.
+    url: https://www.cossa.ru/rocket10/345889/
+    ru:
+      description: О работе в маркетинге и о том, как принимаю решения.
+  - title: AdIndex
+    meta: Speaker profile
+    description: A Q&A for the Mobile Marketing 2025 project.
+    url: https://adindex.ru/specprojects/talks2025/mobile_marketing/speakers/341366.phtml
+    ru:
+      meta: Профиль спикера
+      description: Проект Mobile Marketing 2025.
+  ru: В прессе
+- title: Articles
+  icon: paper
+  items:
+  - title: Quirk's
+    description: A practitioner's guide to rapid incrementality testing.
+    url: https://www.quirks.com/articles/a-practitioner-s-guide-to-rapid-incrementality-testing
+    ru:
+      meta: На английском
+      description: Как быстро проверить, сколько клиентов действительно привела реклама.
+  - title: Cossa
+    description: How to keep traffic and conversions as AI changes search in Russia,
+      with examples from Yandex and Telegram.
+    url: https://www.cossa.ru/trends/345874/
+    ru:
+      description: Как сохранить трафик и конверсии с появлением ИИ-поиска. Примеры
+        из Яндекса, экосистем и Telegram.
+  - title: B2B Press
+    description: How to find B2B clients in channels competitors tend to overlook.
+    url: https://b2bpress.ru/kak-naiti-b2b-klientov-tam-gde-ih-ne-ischut-konkurenti/
+    ru:
+      description: Где искать клиентов в B2B, если привычные каналы уже заняты конкурентами.
+  ru: Статьи
+- title: Jury & expert roles
+  icon: ribbon
+  items:
+  - title: Grand Awards
+    description: Member of the expert panel.
+    url: https://grandawards.ru/experts/
+    ru:
+      description: Участие в экспертном совете.
+  - title: Proxima Star
+    description: Jury participation for industry award evaluation.
+    url: https://proximastar.ru/juri
+    ru:
+      description: Оценивал заявки на премию.
+  - title: Workspace Awards
+    description: Jury role in the marketing category.
+    url: https://workspace.ru/awards/jury/marketing/
+    ru:
+      description: Оценивал проекты в маркетинге.
+  ru: Жюри и экспертные советы

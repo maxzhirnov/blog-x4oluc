@@ -1,0 +1,42 @@
+{{- $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) -}}
+{{- $description := .Description | default .Params.summary | default site.Home.Description | plainify -}}
+{{- $article := and .IsPage (eq .Section "blog") -}}
+{{- $image := "assets/portrait.webp" | absURL -}}
+{{- with .Resources.GetMatch "featured.*" }}{{ $image = (.Fit "1200x1200 webp").Permalink }}{{ end -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+{{ if or (not site.Params.publicBuild) (eq .Kind "404") }}<meta name="robots" content="noindex,nofollow">{{ end }}
+{{ if ne .Kind "404" }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .IsTranslated }}{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}{{ end }}
+{{ end }}
+<link rel="alternate" type="application/rss+xml" href="{{ "blog/index.xml" | relLangURL }}" title="{{ site.Title }}">
+<link rel="icon" href="/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<meta property="og:type" content="{{ if $article }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $image }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ $author := dict "@type" "Person" "name" site.Title "url" ("about/" | absLangURL) "sameAs" (slice site.Data.contact.linkedin site.Data.contact.github) }}
+{{ $schema := dict "@context" "https://schema.org" "@type" "WebPage" "name" $title "url" .Permalink "inLanguage" site.Language.Lang "author" $author }}
+{{ if .IsHome }}{{ $schema = merge $schema (dict "@type" "WebSite") }}{{ end }}
+{{ if eq .Type "about" }}{{ $schema = merge $schema (dict "@type" "ProfilePage" "mainEntity" $author) }}{{ end }}
+{{ if $article }}{{ $schema = merge $schema (dict "@type" "BlogPosting" "headline" .Title "description" $description "image" $image "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02")) }}{{ end }}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{ $css := slice "styles.css" }}
+{{ if .IsHome }}{{ $css = $css | append "card.css" }}{{ end }}
+{{ if eq .Type "projects" }}{{ $css = $css | append "projects.css" }}{{ end }}
+{{ if or (eq .Section "blog") (in (slice "term" "taxonomy") .Kind) }}{{ $css = $css | append "blog.css" }}{{ end }}
+{{ range $css }}{{ with resources.Get . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{ if .IsHome }}
+  {{ range slice "sweep.js" "confetti.js" "card.js" }}{{ with resources.Get . | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}
+{{ end }}
+{{ if and site.Params.publicBuild site.Params.gtm }}
+  <script async src="https://www.googletagmanager.com/gtm.js?id={{ site.Params.gtm }}"></script>
+  <script>window.dataLayer = window.dataLayer || [];window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'})</script>
+{{ end }}

@@ -1,0 +1,11 @@
+{{ range . }}
+  <article class="row">
+    <a class="post-link" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
+      <div>
+        <h2 lang="{{ .Language.Lang }}">{{ .LinkTitle }}</h2>
+        {{ partial "post-meta.html" . }}
+      </div>
+      {{ partial "stamp.html" . }}
+    </a>
+  </article>
+{{ end }}

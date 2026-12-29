@@ -1,6 +1,10 @@
 ---
+build:
+  publishResources: true
 title: "The Soviet Innovation Secret That's Revolutionizing Marketing (And Why Most Marketers Still Don't Get It)"
-summary: "How a 1940s Russian inventor's methodology is solving modern marketing contradictions that brainstorming sessions can't touch. Real case studies with 2-5x performance improvements."
+stamp: idea
+linkTitle: "What a Soviet Inventor Can Teach Marketers"
+summary: "A way to turn competing marketing goals into testable experiments, using TRIZ."
 slug: "triz-marketing-soviet-innovation-secret"
 editable: false
 date: 2026-02-12

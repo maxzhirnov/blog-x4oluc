@@ -1,0 +1,54 @@
+.projects{max-width:780px}
+.projects h1{margin-bottom:clamp(22px,3vw,34px)}
+.projects article+article{margin-top:clamp(16px,2.1vw,30px)}
+.project{
+  display:grid;grid-template-columns:clamp(174px,24vw,216px) minmax(0,1fr);
+  align-items:center;gap:clamp(24px,3.8vw,50px);
+}
+.project-art{pointer-events:none;user-select:none;isolation:isolate}
+.project-art svg{
+  width:100%;height:auto;overflow:visible;
+  filter:drop-shadow(0 2px 1.5px #13213b22) drop-shadow(1px 8px 7px #172e511c)
+}
+.project h2{display:flex;align-items:center;gap:9px;font-size:clamp(22px,2.2vw,26px);letter-spacing:-.036em}
+.project .exit{width:.76em;height:.76em;color:var(--accent);stroke-width:2}
+.project p{max-width:30em;color:var(--soft);margin-top:9px;line-height:1.55;text-wrap:pretty}
+.project:focus-visible{outline-offset:8px;color:var(--accent);border-radius:8px}
+.page-projects footer{padding-top:48px}
+.page-projects .footline{border-top:0}
+@media(max-width:720px){
+  .project{grid-template-columns:minmax(0,1fr) clamp(90px,29vw,170px);gap:10px}
+  .project-art{grid-column:2;grid-row:1}
+  .project-copy{grid-column:1;grid-row:1}
+  .projects article+article{margin-top:34px}
+  .project h2{font-size:clamp(19px,4.7vw,22px);gap:6px}
+  .project p{font-size:16px;line-height:1.48;margin-top:7px}
+}
+@media(max-width:365px){
+  .project h2{font-size:18px}
+}
+/* Листы поворачиваются вокруг кольца, обложка — вокруг корешка. */
+.deck-front,.deck-back,.deck-middle{transform-origin:58px 56px}
+.deck-front{transform:rotate(-8deg)}
+.deck-middle{transform:rotate(-1deg)}
+.deck-back{transform:rotate(6deg)}
+.book-cover{transform-origin:68px 90px}
+.lab-dial{transform-origin:181px 133px}
+.lab-trace{transform-origin:48px 98px}
+@media(prefers-reduced-motion:no-preference){
+  .project-art,.deck-back,.deck-front,.book-cover,.book-ribbon,.lab-trace,.lab-dot,.lab-dial{
+    transition:transform .45s cubic-bezier(.2,.8,.24,1.12)
+  }
+  .lab-key{transition:transform .2s ease}
+  .project:is(:hover,:focus-visible,:active) .project-art{transform:translateY(-3px)}
+  .project:is(:hover,:focus-visible,:active) .exit{transform:translate(2px,-2px)}
+  .project:is(:hover,:focus-visible,:active) .deck-back{transform:rotate(13deg)}
+  .project:is(:hover,:focus-visible,:active) .deck-front{transform:rotate(-13deg)}
+  .project:is(:hover,:focus-visible,:active) .book-cover{transform:skewY(-2deg) scale(.86,1.045)}
+  .project:is(:hover,:focus-visible,:active) .book-ribbon{transform:translateY(5px)}
+  .project:is(:hover,:focus-visible,:active) .lab-dial{transform:rotate(72deg)}
+  .project:is(:hover,:focus-visible,:active) .lab-trace{transform:scaleY(.62)}
+  /* Конечная точка остаётся круглой при изменении высоты графика. */
+  .project:is(:hover,:focus-visible,:active) .lab-dot{transform:translateY(calc(46px * .38))}
+  .project:is(:hover,:focus-visible,:active) .lab-key{transform:translateY(2px)}
+}

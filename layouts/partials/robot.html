@@ -1,0 +1,160 @@
+<svg class="sweeper" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 136">
+  <defs>
+    <radialGradient id="sw-contact">
+      <stop stop-color="#0f1632" stop-opacity=".64"/><stop offset="1" stop-color="#25315a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sw-shell" x1=".45" y1="0" x2=".49" y2="1">
+      <stop stop-color="#c5e0ff"/><stop offset=".04" stop-color="#759fff"/><stop offset=".14" stop-color="#416fff"/>
+      <stop offset=".45" stop-color="#234ff5"/><stop offset=".73" stop-color="#1944e9"/>
+      <stop offset=".96" stop-color="#0922a0"/><stop offset="1" stop-color="#5a72c5"/>
+    </linearGradient>
+    <linearGradient id="sw-round">
+      <stop stop-color="#061165" stop-opacity=".67"/><stop offset=".045" stop-color="#2441c4" stop-opacity=".22"/>
+      <stop offset=".17" stop-color="#a8d1ff" stop-opacity=".18"/><stop offset=".37" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".68" stop-color="#001472" stop-opacity=".12"/><stop offset=".93" stop-color="#050f60" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#8fbbff" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="sw-ceramic" x1=".61" y1="0" x2=".38" y2="1">
+      <stop stop-color="#fff"/><stop offset=".18" stop-color="#f8fcff"/><stop offset=".58" stop-color="#d5ddf0"/>
+      <stop offset=".78" stop-color="#edf3ff"/><stop offset=".94" stop-color="#b3bfd7"/><stop offset="1" stop-color="#647392"/>
+    </linearGradient>
+    <linearGradient id="sw-side">
+      <stop stop-color="#596889" stop-opacity=".87"/><stop offset=".18" stop-color="#aab5d3" stop-opacity=".32"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".14"/><stop offset=".78" stop-color="#fff" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#7c8bab" stop-opacity=".37"/>
+    </linearGradient>
+    <linearGradient id="sw-metal">
+      <stop stop-color="#576387"/><stop offset=".13" stop-color="#e4edff"/><stop offset=".27" stop-color="#fff"/>
+      <stop offset=".51" stop-color="#a5b1c9"/><stop offset=".73" stop-color="#727e98"/><stop offset=".89" stop-color="#d8e4ff"/><stop offset="1" stop-color="#48536e"/>
+    </linearGradient>
+    <linearGradient id="sw-rim" x1=".28" y1="0" x2=".77" y2="1">
+      <stop stop-color="#697898"/><stop offset=".13" stop-color="#d5dff2"/><stop offset=".37" stop-color="#fff"/>
+      <stop offset=".65" stop-color="#b8c2d8"/><stop offset=".88" stop-color="#78849e"/><stop offset="1" stop-color="#ebf3ff"/>
+    </linearGradient>
+    <linearGradient id="sw-rubber" x2="0" y2="1">
+      <stop stop-color="#0c1022"/><stop offset=".21" stop-color="#485066"/><stop offset=".48" stop-color="#252a3b"/>
+      <stop offset=".88" stop-color="#10121f"/><stop offset="1" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="sw-visor" x1=".45" y1="0" x2=".6" y2="1">
+      <stop stop-color="#596686"/><stop offset=".23" stop-color="#212941"/><stop offset=".57" stop-color="#060b17"/>
+      <stop offset=".86" stop-color="#090d1a"/><stop offset="1" stop-color="#192441"/>
+    </linearGradient>
+    <linearGradient id="sw-glint" x1=".21" y1="0" x2=".78" y2="1">
+      <stop stop-color="white" stop-opacity=".59"/><stop offset=".32" stop-color="#a0c9ff" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#addaff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sw-led">
+      <stop stop-color="#cffaff"/><stop offset=".3" stop-color="#a6eaff" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#4fbaff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sw-amber">
+      <stop stop-color="#b84401"/><stop offset=".29" stop-color="#ffae00"/><stop offset=".48" stop-color="#ffe375"/>
+      <stop offset=".78" stop-color="#ff9e00"/><stop offset="1" stop-color="#f45600"/>
+    </linearGradient>
+    <radialGradient id="sw-light">
+      <stop stop-color="#fff4b1"/><stop offset=".38" stop-color="#ffba38" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#ffab23" stop-opacity="0"/>
+    </radialGradient>
+    <path id="sw-bin" d="M7 56Q7 31 30 30L80 28Q93 28 99 40L103 84L81 102H24Q7 102 7 87Z"/>
+    <path id="sw-pod" d="M83 47Q83 19 109 18H130Q154 18 162 44L167 64Q172 86 149 88L108 89Q83 88 83 63Z"/>
+    <path id="sw-screen" d="M98 49Q98 31 115 30H141Q156 30 161 46L165 61Q167 74 152 75H115Q98 75 98 60Z"/>
+    <clipPath id="sw-panel"><use href="#sw-bin"/></clipPath>
+    <g id="sw-eye">
+      <ellipse rx="10" ry="15" fill="url(#sw-led)"/>
+      <rect x="-3.6" y="-8.5" width="7.2" height="17" rx="3.6" fill="#b9f4ff"/>
+      <rect x="-2.5" y="-7.7" width="5" height="15.4" rx="2.5" fill="#fff"/>
+    </g>
+    <g id="sw-wheel">
+      <ellipse rx="27" ry="4" cy="20" fill="url(#sw-contact)"/>
+      <circle r="21.4" fill="url(#sw-rubber)"/>
+      <circle r="18.7" stroke="#131926" stroke-width=".8" fill="none"/>
+      <circle r="15.8" fill="#080d1a"/>
+      <circle r="14" fill="url(#sw-rim)"/>
+      <circle r="12" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width=".8"/>
+      <circle r="7.6" fill="#536484"/>
+      <circle r="6.9" fill="url(#sw-shell)"/>
+      <circle r="3" fill="url(#sw-rim)"/>
+    </g>
+    <g id="sw-hub" stroke="#1b2840" stroke-linecap="round" stroke-width="2.4">
+      <path d="M-2.2-10.4H2.2M-2.2 10.4H2.2M-10.4-2.2V2.2M10.4-2.2V2.2"/>
+    </g>
+  </defs>
+
+  <ellipse cx="92" cy="128" rx="92" ry="8" fill="url(#sw-contact)"/>
+  <rect x="22" y="88" width="123" height="31" rx="14" fill="#0b1021"/>
+  <path d="M133 103L179 115" stroke="#0f172b" stroke-width="9"/>
+  <path d="M133 102L179 114" stroke="#7889a7" stroke-width="3"/>
+
+  <g class="chassis">
+    <!-- Сборник и деколь с ленты визитки -->
+    <use href="#sw-bin" fill="url(#sw-shell)"/>
+    <use href="#sw-bin" fill="url(#sw-round)"/>
+    <g clip-path="url(#sw-panel)" fill="none">
+      <path d="M5 48L90 46" stroke="#0c239d" stroke-width="1.25" opacity=".58"/>
+      <path d="M5 49L90 47" stroke="#e1efff" opacity=".47"/>
+      <path d="M13 40Q18 32 33 32L72 30" stroke="#fff" stroke-linecap="round" stroke-width="1.6" opacity=".69"/>
+      <g stroke="#d4e5ff" stroke-width=".6" opacity=".31">
+        <circle cx="112" cy="104" r="44"/><circle cx="112" cy="104" r="47"/>
+        <circle cx="112" cy="104" r="50"/><circle cx="112" cy="104" r="53"/>
+        <circle cx="112" cy="104" r="56"/><circle cx="112" cy="104" r="59"/>
+        <circle cx="112" cy="104" r="62"/><circle cx="112" cy="104" r="65"/>
+        <circle cx="112" cy="104" r="68"/><circle cx="112" cy="104" r="71"/>
+      </g>
+    </g>
+    <path d="M31 67H55M43 55V79M34.5 58.5L51.5 75.5M34.5 75.5L51.5 58.5" stroke="white" stroke-width="3.5"/>
+    <rect x="5.5" y="69" width="5" height="14" rx="2.5" fill="#1e2b51"/>
+    <rect x="5" y="70" width="3.6" height="11" rx="2" fill="#ff5247"/>
+    <rect x="6" y="71" width="1.3" height="7" rx=".7" fill="#ffcb9c"/>
+
+    <!-- Нижний обтекатель -->
+    <path d="M10 89H155Q164 89 161 102L159 110L18 112Q4 109 5 97Z" fill="url(#sw-rubber)"/>
+    <path d="M57 86L74 85Q84 82 85 71H145Q165 71 165 91L164 98Q163 105 154 105L62 106Z" fill="url(#sw-shell)"/>
+    <path d="M82 79Q97 92 159 84L163 91Q98 98 82 79Z" fill="#071558" opacity=".38"/>
+    <path d="M148 96L163 95" stroke="#95c5ff" stroke-width="5.3" stroke-linecap="round"/>
+    <path d="M149 95.6L162 95" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M14 110A27 27 0 0 1 68 110M94 110A27 27 0 0 1 148 110" fill="#060c1f" stroke="#142344" stroke-width="1.2"/>
+    <path d="M14 109A27 27 0 0 1 68 109H94A27 27 0 0 1 148 109" fill="none" stroke="url(#sw-shell)" stroke-width="4"/>
+    <path d="M14 106Q17 85 38 82M95 105Q99 84 120 82" fill="none" stroke="#97b7ff" stroke-width="1.1"/>
+    <rect x="72" y="97" width="19" height="4" rx="2" fill="#132f9b"/>
+    <path d="M75 98H88" stroke="#628eff" stroke-width="1.2" stroke-dasharray="1 2"/>
+
+    <!-- Корпус, глянцевое стекло и индикаторы -->
+    <use href="#sw-pod" fill="url(#sw-ceramic)" stroke="#98a6bf" stroke-width=".55"/>
+    <use href="#sw-pod" fill="url(#sw-side)"/>
+    <path d="M88 37Q93 20 112 20H131Q145 21 151 29" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <use href="#sw-screen" fill="url(#sw-visor)" stroke="#101726" stroke-width="2"/>
+    <path d="M100 48Q100 32 115 32H141Q153 32 157 42Q117 37 101 62Z" fill="url(#sw-glint)"/>
+    <path d="M102 44Q104 33 116 33H139" fill="none" stroke="#e2eeff" opacity=".45" stroke-linecap="round"/>
+    <path d="M148 34Q155 35 159 50L162 61Q163 70 157 71" fill="none" stroke="#c3d7ff" stroke-width="1.4" opacity=".26"/>
+    <path d="M102 71Q106 77 117 77H150Q161 77 164 72" fill="none" stroke="white" stroke-width="1.4" opacity=".76"/>
+    <circle cx="91.5" cy="54" r="3" fill="#94a1bf"/><circle cx="91.5" cy="53.5" r="2" fill="#3c4861"/>
+    <g class="gaze" transform="translate(137 54)">
+      <g transform="translate(-10 0)"><use class="wink" href="#sw-eye"/></g>
+      <use href="#sw-eye" x="10"/>
+    </g>
+    <ellipse cx="113" cy="19" rx="14" ry="1.6" fill="#101a39" opacity=".25"/>
+    <rect x="102.5" y="15" width="21" height="4" rx="2" fill="url(#sw-metal)"/>
+    <path d="M105 16L106 10Q107 6 113 6T120 10L121 16Z" fill="url(#sw-amber)"/>
+    <path d="M108 12Q108 8 113 8" stroke="#fffde1" stroke-linecap="round" fill="none" stroke-width="1.6"/>
+    <ellipse class="beacon" cx="113" cy="10" rx="17" ry="13" fill="url(#sw-light)"/>
+  </g>
+  <g transform="translate(41 111)"><use href="#sw-wheel"/><use class="rolling" href="#sw-hub"/></g>
+  <g transform="translate(121 111)"><use href="#sw-wheel"/><use class="rolling" href="#sw-hub"/></g>
+
+  <!-- Рукав, редуктор и вращающаяся тарелка щётки -->
+  <path d="M151 105Q173 96 181 111" fill="none" stroke="#181f35" stroke-width="9.5"/>
+  <path d="M151 104Q173 95 181 110" fill="none" stroke="#75829c" stroke-dasharray="1.5 2" stroke-width="7"/>
+  <ellipse cx="181" cy="131" rx="29" ry="4" fill="url(#sw-contact)"/>
+  <g transform="translate(181 117)">
+    <path d="M-19 0H19L26 12Q16 16 0 16Q-17 16-26 12Z" fill="#141b2e"/>
+    <path d="M-26 12L-17 1M-22 13L-14 3M-18 14L-11 0M-14 14L-8 0M-10 14L-6 0M-6 14L-4 0M-2 15L-1 0M2 14L1 0M6 14L4 0M10 14L7 0M14 14L9 0M18 14L12 0M22 13L14 0M26 12L17 0" fill="none" stroke="#36415b" stroke-width="1.8" stroke-linecap="round"/>
+    <g transform="translate(0 5) scale(1 .26)">
+      <circle r="19.5" fill="#222c40"/>
+      <circle class="bristles" r="20" fill="none" stroke="#6e7c96" stroke-width="7" stroke-dasharray="2 4.283"/>
+    </g>
+    <rect x="-21" y="-3" width="42" height="8" rx="4" fill="url(#sw-shell)"/>
+    <path d="M-20 1Q-20-5-8-7H8Q19-5 20 1Q0 5-20 1" fill="url(#sw-rim)"/>
+    <rect x="-9" y="-10" width="18" height="9.5" rx="4" fill="url(#sw-metal)"/>
+    <ellipse rx="7.5" ry="2" cy="-9" fill="#edf5ff"/>
+  </g>
+</svg>

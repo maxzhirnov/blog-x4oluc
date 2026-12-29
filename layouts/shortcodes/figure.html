@@ -1,0 +1,2 @@
+{{ $img := .Page.Resources.GetMatch (.Get "src") }}
+{{ partial "picture.html" (dict "resource" $img "alt" (.Get "alt") "caption" (.Get "caption")) }}

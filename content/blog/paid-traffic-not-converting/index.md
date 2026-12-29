@@ -1,5 +1,9 @@
 ---
+build:
+  publishResources: true
 title: "Why Your Paid Traffic Is Not Converting (and How to Fix It Step-by-Step)"
+stamp: traffic
+linkTitle: "Why Your Paid Traffic Is Not Converting"
 summary: "Paid traffic not converting? Learn how to diagnose funnel drop-offs, find the real bottleneck, and fix low conversion step by step."
 seo:
   title: "Why Paid Traffic Is Not Converting: Step-by-Step Funnel Diagnosis Guide"

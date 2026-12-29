@@ -1,0 +1,19 @@
+{{ define "main" }}
+<section class="projects">
+  <h1>{{ .Title }}</h1>
+  {{ range .Params.projects }}
+    <article id="{{ .id }}">
+      <a class="project" href="{{ .link }}" target="_blank" rel="noopener noreferrer"
+         aria-labelledby="{{ .id }}-name" aria-describedby="{{ .id }}-info">
+        <div class="project-art" aria-hidden="true">
+          {{ partial (printf "projects/%s.html" .id) . }}
+        </div>
+        <div class="project-copy">
+          <h2 id="{{ .id }}-name">{{ .title }}{{ partial "icon.html" "exit" }}</h2>
+          <p id="{{ .id }}-info">{{ .text }}</p>
+        </div>
+      </a>
+    </article>
+  {{ end }}
+</section>
+{{ end }}

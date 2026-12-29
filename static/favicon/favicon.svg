@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 100 100">
+  <title>MZ</title>
+  <defs><linearGradient id="c" x1="0" x2=".32" y2="1"><stop stop-color="#3965ff"/><stop offset="1" stop-color="#1742d3"/></linearGradient></defs>
+  <rect x="0" y="0" width="100" height="100" rx="23" fill="url(#c)"/>
+  <path transform="translate(50 49) scale(0.91) translate(-45 -27) rotate(-5 45 27)" d="M5 38C9 31 16 15 21 9c3-4 5-2 2 7l-6 19C29 20 38 6 41 6c4 0-5 24-6 30C35 39 48 14 54 13c4-1-6 22-4 23 3 2 22-14 30-22-5 1-19 6-22 6m5 14 18-21-19 22c8-3 15-6 24-7M12 48q30-11 60-10" fill="none" stroke="#fff" stroke-width="6.0" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

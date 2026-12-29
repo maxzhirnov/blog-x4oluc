@@ -1,0 +1,11 @@
+{{- $seen := newScratch -}}
+{{- $entries := slice -}}
+{{- range (where site.RegularPages "Section" "blog") -}}
+  {{- $entries = $entries | append . -}}{{- $seen.Set .TranslationKey true -}}
+{{- end -}}
+{{- range (where site.AllPages "Section" "blog") -}}
+  {{- if and .IsPage (not ($seen.Get .TranslationKey)) -}}
+    {{- $entries = $entries | append . -}}{{- $seen.Set .TranslationKey true -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort $entries "Date" "desc") -}}

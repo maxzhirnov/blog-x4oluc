@@ -1,0 +1,12 @@
+<div class="lang" role="group" aria-label="{{ i18n "language" }}">
+  {{ range slice "ru" "en" }}
+    {{ $lang := . }}{{ $active := eq $lang site.Language.Lang }}
+    {{ $label := cond (eq . "ru") "RU" "ENG" }}
+    {{ $title := cond (eq . "ru") "Русский" "English" }}
+    {{ $url := cond (eq . "ru") "/ru/blog/" "/blog/" }}
+    {{ $matched := false }}
+    {{ range $.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $url = .RelPermalink }}{{ $matched = true }}{{ end }}{{ end }}
+    {{ if not $matched }}{{ $title = cond (eq . "ru") "Все записи · без перевода" "All posts · no translation" }}{{ end }}
+    <a href="{{ $url }}" lang="{{ . }}" hreflang="{{ . }}" title="{{ $title }}" aria-label="{{ $label }} · {{ $title }}" data-lang="{{ . }}"{{ if $active }} aria-current="true"{{ end }}>{{ $label }}</a>
+  {{ end }}
+</div>

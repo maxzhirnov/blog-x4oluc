@@ -1,5 +1,9 @@
 ---
+build:
+  publishResources: true
 title: "From Buzzword to Breakthrough: The Marketing Manager's Guide to Real Proactivity"
+stamp: plane
+linkTitle: "What Does “Be More Proactive” Actually Mean?"
 summary: "Stop guessing what 'be more proactive' means. Get a concrete framework with 10 actionable strategies, real examples, and a 30-day challenge to level up your marketing career."
 slug: "marketing-manager-proactivity-guide-2025"
 editable: false

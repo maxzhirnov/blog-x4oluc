@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{ $posts := partial "posts.html" . }}
+<section class="archive">
+  <h1>{{ .Title }}</h1>
+  {{ partial "archive.html" (dict "page" . "entries" $posts) }}
+  {{ $albums := where $posts "Params.photos" "!=" nil }}
+  {{ with $albums }}
+  <details id="photos">
+    <summary>{{ partial "icon.html" "camera" }} {{ i18n "photos" }}</summary>
+    <div class="photos">{{ range . }}{{ partial "album.html" (dict "post" . "index" true) }}{{ end }}</div>
+  </details>
+  {{ partial "viewer.html" . }}
+  {{ end }}
+</section>
+{{ end }}

@@ -1,0 +1,45 @@
+{{ define "main" }}
+<section class="hanging">
+    {{ partial "bail.html" . }}
+
+    <div class="suspension">
+     <canvas class="confetti" aria-hidden="true"></canvas>
+     <svg class="cord" fill="none" aria-hidden="true" width="100%" height="100%"><defs>
+       <linearGradient id="fabric"><stop stop-color="#1532a4"/><stop offset=".18" stop-color="#3059f4"/><stop offset=".7" stop-color="#365cf8"/><stop offset="1" stop-color="#213dcc"/></linearGradient>
+       <pattern id="threads" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><path d="M0 0H3" stroke="white" opacity=".22" stroke-width="1"/></pattern>
+       <path id="band" d="M0 0"/></defs>
+       <use href="#band" stroke="#142c85" stroke-width="33"/><use href="#band" stroke="#2e52ee" stroke-width="31"/><use href="#band" stroke="url(#threads)" stroke-width="31"/>
+       <use href="#band" stroke="#182f92" stroke-opacity=".5" stroke-dasharray="2 2" stroke-width="29"/>
+       <use href="#band" stroke="#335afb" stroke-width="25"/><use href="#band" stroke="url(#threads)" stroke-width="25"/>
+       <text fill="white" font-size="12" font-weight="700" dy="4.3" letter-spacing="1.6"><textPath href="#band" startOffset="0"> MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ　 ✳　 MZ</textPath></text></svg>
+     <div class="pendulum">
+      <div class="clasp" aria-hidden="true"><svg class="hw-fitted" viewBox="0 0 52 72" aria-hidden="true"><use href="#hw-a"/></svg></div>
+      <div class="badge">
+       <div class="side front">
+        <div class="rivet"></div><div class="front-copy">
+         <span class="badge-portrait"><img src="/assets/portrait.webp" alt="" width="115" height="136" draggable="false"></span>
+         <div>
+         <h1>{{ delimit .Params.name "<br>" | safeHTML }}</h1><p>{{ delimit .Params.lines "<br>" | safeHTML }}</p></div></div>
+        <div class="stripe"><span class="foil" aria-hidden="true"></span><span>mzhirnov.com</span>{{ partial "mark.html" . }}</div>
+       </div>
+       <div class="side reverse" inert>
+        <div class="rivet"></div><div><strong>{{ i18n "contact" }}</strong>
+        <div class="email-row">
+         <a href="mailto:{{ site.Data.contact.email }}">{{ site.Data.contact.email }}</a>
+         <button class="copy-email" type="button" aria-label="{{ i18n "copy" }}" title="{{ i18n "copy" }}" hidden><svg class="icon copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2zM5 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button>
+         <span class="sr" role="status"></span>
+        </div>
+        {{ partial "social.html" . }}</div><div class="stripe"><span class="foil" aria-hidden="true"></span><span>mzhirnov.com</span>{{ partial "mark.html" . }}</div>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="actions"><button type="button" class="pull" title="{{ i18n "pullTitle" }}" aria-label="{{ i18n "pullHint" }}"><span>{{ i18n "pull" }}</span><svg width="15" height="15" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M8 2v11m-4-4 4 4 4-4"/></svg></button><span class="or">·</span><button type="button" class="flip" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a9 9 0 0 1 16-2l2 3M21 5v5h-5m5 5a9 9 0 0 1-16 2l-2-3m0 5v-5h5"/></svg><span>{{ i18n "flip" }}</span></button></div>
+    <span class="sr" id="confetti-status" role="status"></span>
+    {{ partial "nav.html" . }}
+    <div class="confetti-floor" hidden aria-hidden="true">
+     <canvas class="settled"></canvas><canvas class="loose"></canvas>
+     {{ partial "robot.html" . }}
+
+    </div></section>
+{{ end }}

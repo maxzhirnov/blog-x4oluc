@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{ $ru := eq site.Language.Lang "ru" }}
+<div class="archive media">
+  <h1>{{ i18n "mediaShort" }}</h1>
+  {{ range site.Data.media }}
+    <section aria-labelledby="media-{{ .icon }}">
+      <h2 id="media-{{ .icon }}">
+        {{ partial "media-icon.html" .icon }}
+        <span>{{ cond $ru .ru .title }}</span>
+      </h2>
+      <ul role="list">
+        {{ range .items }}
+          {{ $copy := cond $ru .ru . }}
+          <li>
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+              <div class="media-heading">
+                <h3>{{ .title }}{{ partial "icon.html" "exit" }}</h3>
+                {{ with $copy.meta }}<span class="meta">{{ . }}</span>{{ end }}
+              </div>
+              <p>{{ $copy.description }}</p>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+</div>
+{{ end }}

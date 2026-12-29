@@ -1,0 +1,9 @@
+{{ $pager := .page.Paginate .entries }}
+{{ partial "rows.html" $pager.Pages }}
+{{ if gt $pager.TotalPages 1 }}
+<nav class="pagination" aria-label="{{ i18n "writing" }}">
+  {{ with $pager.Prev }}<a href="{{ .URL }}">← {{ .PageNumber }}</a>{{ end }}
+  <span aria-current="page">{{ $pager.PageNumber }}</span>
+  {{ with $pager.Next }}<a href="{{ .URL }}">{{ .PageNumber }} →</a>{{ end }}
+</nav>
+{{ end }}

@@ -1,0 +1,14 @@
+<dialog id="viewer" aria-label="{{ i18n "photos" }}">
+  <div class="viewer-in">
+    <button class="close" type="button" aria-label="{{ i18n "close" }}">{{ partial "icon.html" "close" }}</button>
+    <div class="viewer-photo"><img alt="" draggable="false"></div>
+    <div class="vfoot"><div><p aria-live="polite" id="caption"></p><a id="origin" hidden></a></div>
+      <div class="vkeys">
+        <button type="button" aria-label="{{ i18n "previous" }}" data-step="-1">{{ partial "icon.html" "left" }}</button>
+        <span id="counter"></span>
+        <button type="button" aria-label="{{ i18n "next" }}" data-step="1">{{ partial "icon.html" "right" }}</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+{{ with resources.Get "viewer.js" | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}

@@ -88,7 +88,7 @@
 }
 .body hr{border:0;height:1.2em;overflow:visible;text-align:center;color:var(--accent)}
 .body hr::after{content:"✳　✳　✳";font-size:.77em}
-.sign-off{display:block;width:fit-content;margin-top:30px}
+.sign-off{display:block;width:fit-content;margin-top:30px;margin-inline-start:auto}
 .sign-off .sig{width:62px}
 .read-next{margin-top:52px}
 .more-posts{display:flex;gap:5px;align-items:center;font-size:15px;color:var(--accent);margin-bottom:8px}

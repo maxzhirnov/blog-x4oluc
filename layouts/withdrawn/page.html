@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="article">
+  <header class="letterhead">
+    <a class="back" href="{{ "blog/" | relLangURL }}">{{ partial "icon.html" "left" }} {{ i18n "back" }}</a>
+    {{ partial "stamp.html" . }}
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="body"><p>{{ .Description }}</p></div>
+</section>
+{{ end }}

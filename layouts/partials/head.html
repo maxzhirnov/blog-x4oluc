@@ -1,13 +1,14 @@
 {{- $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) -}}
 {{- $description := .Description | default .Params.summary | default site.Home.Description | plainify -}}
-{{- $article := and .IsPage (eq .Section "blog") -}}
+{{- $article := and .IsPage (eq .Section "blog") (ne .Type "withdrawn") -}}
 {{- $image := "assets/portrait.webp" | absURL -}}
 {{- with .Resources.GetMatch "featured.*" }}{{ $image = (.Fit "1200x1200 webp").Permalink }}{{ end -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
-{{ if or (not site.Params.publicBuild) (eq .Kind "404") }}<meta name="robots" content="noindex,nofollow">{{ end }}
+{{ if or (not site.Params.publicBuild) (eq .Kind "404") }}<meta name="robots" content="noindex,nofollow">
+{{ else if or (eq .Type "withdrawn") (and (eq .Kind "term") (not .RegularPages)) }}<meta name="robots" content="noindex">{{ end }}
 {{ if ne .Kind "404" }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{ if .IsTranslated }}{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}{{ end }}

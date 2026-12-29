@@ -7,6 +7,7 @@
     {{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title | humanize }} {{ partial "icon.html" "right" }}</a></li>{{ end }}
   </ul>
 {{ else }}
+  {{ if and (eq .Kind "term") (not .RegularPages) }}<p class="body">{{ .Description }}</p>{{ end }}
   {{ partial "archive.html" (dict "page" . "entries" .RegularPages.ByDate.Reverse) }}
 {{ end }}</section>
 {{ end }}

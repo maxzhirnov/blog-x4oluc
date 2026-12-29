@@ -1,5 +1,8 @@
 <span class="post-meta">
   <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_medium" .Date }}</time>
+  {{ if and (eq page .) (.Lastmod.After .Date) }}
+  <span>{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ time.Format ":date_medium" .Lastmod }}</time></span>
+  {{ end }}
   <span>{{ .ReadingTime }} {{ i18n "minutes" }}<span class="reading"> {{ i18n "reading" }}</span></span>
   <span class="post-lang">{{ upper .Language.Lang }}</span>
 </span>

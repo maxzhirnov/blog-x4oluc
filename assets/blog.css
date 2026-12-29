@@ -69,6 +69,23 @@
 .letterhead h1,.letterhead .post-meta{grid-column:1/-1}
 .letterhead h1{margin-top:40px;font-size:clamp(33px,4.2vw,50px);line-height:1.1;letter-spacing:-.045em;text-wrap:pretty}
 .letterhead .post-meta{margin-top:18px}
+.article .body table{
+  display:table;width:100%;margin:1.55em 0;line-height:1.4;
+  font-variant-numeric:tabular-nums;
+}
+.article .body :is(th,td){
+  min-width:0;max-width:none;padding:.62em .45em;
+  vertical-align:middle;border:0;
+}
+.article .body :is(th,td):not(:first-child){text-align:right}
+.article .body th{white-space:nowrap;font-weight:680;color:var(--ink)}
+.article .body tbody tr:nth-child(odd){background:#1746db08}
+.article .body tbody tr:last-child td:not(:first-child){font-weight:720;color:var(--accent)}
+@media(max-width:480px){
+  .article .body table{font-size:clamp(14px,3.8vw,16px)}
+  .article .body :is(th,td){padding-inline:.36em}
+  .article .body th{font-size:.92em}
+}
 .body hr{border:0;height:1.2em;overflow:visible;text-align:center;color:var(--accent)}
 .body hr::after{content:"✳　✳　✳";font-size:.77em}
 .sign-off{display:block;width:fit-content;margin-top:30px}

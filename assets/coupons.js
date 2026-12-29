@@ -13,7 +13,7 @@
     const extra = (100 - shared) * 4 - shared * 8
     count.textContent = shared
     profit.value = (extra < 0 ? '−$' : '+$') + Math.abs(extra)
-    range.setAttribute('aria-valuetext', shared + ' out of 100 people use both codes')
+    range.setAttribute('aria-valuetext', shared + ' out of 100 people get both rewards')
     chart.style.setProperty('--share', shared + '%')
     chart.toggleAttribute('data-loss', extra < 0)
     for (const button of steps) {

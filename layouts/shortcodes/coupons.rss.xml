@@ -1,5 +1,5 @@
 {{- if eq (.Get 0) "people" -}}
-<p><em>80 use the flyer alone, 20 use both codes, 80 use the email alone. That’s 200 coupons for 180 customers.</em></p>
+<p><em>80 use just the welcome code, 20 get both rewards and 80 get just the cashback. That’s 200 rewards for 180 customers.</em></p>
 {{- else -}}
-<p>If 33 shoppers use both coupons, the email adds $4. At 34, we’re $8 worse off. <a href="{{ .Page.Permalink }}#overlap">Try the interactive chart.</a></p>
+<p>If 33 shoppers get both rewards, cashback adds $4 in profit. At 34, we’re $8 worse off. <a href="{{ .Page.Permalink }}#overlap">Try the interactive chart.</a></p>
 {{- end -}}

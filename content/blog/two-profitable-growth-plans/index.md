@@ -1,7 +1,7 @@
 ---
 title: "I’d Pay Some Customers Twice"
 stamp: rewards
-summary: "One grocery order, two $8 coupons. I’d still send Friday’s email. Try moving the slider to see when I’d change my mind."
+summary: "I got $8 off my groceries and another $8 back for ordering in the app. What did the store get for that second $8?"
 slug: "two-profitable-growth-plans"
 editable: false
 date: 2026-11-16
@@ -13,58 +13,62 @@ categories:
   - growth
 ---
 
-I love it when I enter a promo code at checkout and the box is still there.
+Imagine it’s Friday. I’m about to pay for my groceries when a banner pops up on the store’s website.
 
-I take that as an invitation.
+> Finish your first order in the app and get $8 cash back.
 
-Imagine I’m ordering groceries from a new delivery service. I’ve got an $8 coupon on a flyer stuck to my fridge and another one in my inbox.
+I’ve already used an $8 welcome code from a flyer on my fridge.
 
-I try both. My groceries are now $16 cheaper.
+Naturally, I download the app.
 
-I can picture my receipt landing in the marketing team’s chat.
+My basket comes with me. So does the discount.
+
+The acquisition team gets a new customer. The app team gets my first order. I get $16.
+
+All three of us have an excellent Friday.
+
+Somewhere at this entirely fictional grocery store, someone drops my receipt into the marketing team’s chat.
 
 > Are we seriously paying this guy twice?
 
 As the guy, I’d like to thank everyone involved.
 
-Now put me in charge of the marketing budget.
+**If it were my budget, I might do it again.**
 
-It’s Thursday. The next email goes out tomorrow. The earliest we can fix the checkout is Monday.
+I know exactly what that second $8 bought the store that Friday. It got me to move my basket from one screen to another.
 
-**Do I cancel Friday’s email?**
+Now imagine you saw the same offer in an ad while you were still deciding where to shop. Eight dollars was enough to get you to try this place instead of your usual store.
 
-Here’s the forecast. I made it up, along with the store.
-
-The flyer alone would bring in 100 customers. So would the email. Twenty of us would order with either offer. Give us both codes and we’ll use both.
+Here’s my made-up forecast. The code alone brings in 100 new customers. So does cashback. Twenty of us would order with either offer. Give us both and we’ll take both.
 
 {{< coupons "people" >}}
 
-Say the store makes $12 per new customer over six months, after costs but before coupons. With the flyer alone, that leaves $4 each, or $400.
+Say each new customer is worth $12 over six months, after costs but before rewards. For now, assume we order just as often on the website as in the app.
 
-The email brings in 80 more people at $4 each. That’s $320. The 20 of us with flyers on our fridges collect another $8 each. There goes $160.
+With the welcome code alone, the store keeps $4 per customer. That’s $400.
+
+Adding cashback brings in 80 more customers at $4 each. That’s another $320. The 20 of us who’d have ordered with the code anyway get an extra $8 each. There goes $160.
 
 We’re left with **$560 instead of $400**.
 
-I can approve that and still be irritated by the duplicate payouts.
-
-It takes two extra customers just to cover my second coupon. How many people like me can the store afford?
+It takes two extra customers to cover my second $8. How many people like me can the store afford?
 
 {{< coupons "profit" >}}
 
 **The number I’d argue about hardest is 80.**
 
-Let’s replay my order with the one-code limit in place.
+Suppose I’d tossed the flyer out with the junk mail. I still need coffee. I still fill my basket on the website. I still switch to the app for $8.
 
-The flyer got me to fill my basket. By checkout, I’m on the sofa. My phone is in my hand. The flyer is in the kitchen.
+Now I’m in the “Cashback only” circle, right next to you.
 
-Guess which code I use.
+Our receipts could be identical. Only one of us switched grocery stores.
 
-The coupon report gives the email credit for a new customer. All the email did was save me a walk to the fridge.
+So yes, I’d run both offers. Before the first ad goes out, I’d randomly split eligible households into two groups. Both get the flyer. Only one sees the cashback offer in ads, on the website and in the app.
 
-So yes, I’d send Friday’s email. I’d give every eligible household the flyer, then randomly leave some of them off the mailing list.
+Six months later, I’d compare the two groups’ average profit per household after discounts and cashback. I’d count orders from both the website and the app. Households that never ordered stay in the average, too.
 
-Six months later, I’d compare the average profit per household in each group, after coupons. I’d count the households that never ordered, too.
+And that bit about ordering just as often either way?
 
-On Monday I’d limit orders to one coupon each. If all 180 customers still order, that saves another $160.
+Next Friday I’ll be out of coffee again.
 
-And I’d get my own grocery order in on Sunday.
+And guess whose app is on my phone.
